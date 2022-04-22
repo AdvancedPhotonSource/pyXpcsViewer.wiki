@@ -1,7 +1,7 @@
 
 
 ## The integrated scattering pattern over the whole time series.
-[]https://github.com/AdvancedPhotonSource/pyXpcsViewer/blob/master/docs/images/saxs2d.png)
+[](https://github.com/AdvancedPhotonSource/pyXpcsViewer/blob/master/docs/images/saxs2d.png)
 
 ## The reduced one-dimensional small-angle scattering data.
   ![saxs1d](/docs/images/saxs1d.png)
