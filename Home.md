@@ -1,7 +1,7 @@
 Welcome to the pyXpcsViewer wiki!
 
 ## Screenshot samplers from the GUI:
-[pyXpcsViewer Gallery](https://github.com/AdvancedPhotonSource/pyXpcsViewer/wiki/pyXpcsViewer-Gallery)
+* [pyXpcsViewer Gallery](https://github.com/AdvancedPhotonSource/pyXpcsViewer/wiki/pyXpcsViewer-Gallery)
 
 ## Step-by-step guide of installing pyXpcsViewer:
 
