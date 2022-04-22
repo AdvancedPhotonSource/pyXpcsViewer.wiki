@@ -75,3 +75,18 @@ tauq_fit["tauq_fit_line"]
 ```
 are the fitted values of the τ vs. Q plot.
 
+
+## Averaging XPCS results
+Similar as in the GUI, the averaging can be performed using the script mode. The syntax is:
+```
+from xpcs_viewer.module.average_toolbox import do_average
+
+do_average(flist, 
+           work_dir=None, save_path=None, 
+           avg_window=3, avg_qindex=0, avg_blmin=0.95, avg_blmax=1.05,
+           fields=['saxs_2d', 'saxs_1d', 'g2', 'g2_err']
+```
+
+`flist` is a python list containing the names of the file to be averaged;   
+`work_dir` is the full path of the result files;   
+`save_path` is the full path and name the average file will be saved to.   
